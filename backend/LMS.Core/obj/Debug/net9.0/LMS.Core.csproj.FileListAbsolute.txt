@@ -1,0 +1,11 @@
+C:\Users\Trainee.DESKTOP-24L61PS\Documents\UdemyLMS\backend\LMS.Core\bin\Debug\net9.0\LMS.Core.deps.json
+C:\Users\Trainee.DESKTOP-24L61PS\Documents\UdemyLMS\backend\LMS.Core\bin\Debug\net9.0\LMS.Core.dll
+C:\Users\Trainee.DESKTOP-24L61PS\Documents\UdemyLMS\backend\LMS.Core\bin\Debug\net9.0\LMS.Core.pdb
+C:\Users\Trainee.DESKTOP-24L61PS\Documents\UdemyLMS\backend\LMS.Core\obj\Debug\net9.0\LMS.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Trainee.DESKTOP-24L61PS\Documents\UdemyLMS\backend\LMS.Core\obj\Debug\net9.0\LMS.Core.AssemblyInfoInputs.cache
+C:\Users\Trainee.DESKTOP-24L61PS\Documents\UdemyLMS\backend\LMS.Core\obj\Debug\net9.0\LMS.Core.AssemblyInfo.cs
+C:\Users\Trainee.DESKTOP-24L61PS\Documents\UdemyLMS\backend\LMS.Core\obj\Debug\net9.0\LMS.Core.csproj.CoreCompileInputs.cache
+C:\Users\Trainee.DESKTOP-24L61PS\Documents\UdemyLMS\backend\LMS.Core\obj\Debug\net9.0\LMS.Core.dll
+C:\Users\Trainee.DESKTOP-24L61PS\Documents\UdemyLMS\backend\LMS.Core\obj\Debug\net9.0\refint\LMS.Core.dll
+C:\Users\Trainee.DESKTOP-24L61PS\Documents\UdemyLMS\backend\LMS.Core\obj\Debug\net9.0\LMS.Core.pdb
+C:\Users\Trainee.DESKTOP-24L61PS\Documents\UdemyLMS\backend\LMS.Core\obj\Debug\net9.0\ref\LMS.Core.dll

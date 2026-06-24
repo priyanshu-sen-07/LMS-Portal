@@ -1,0 +1,308 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Trainee.DESKTOP-24L61PS\\Documents\\UdemyLMS\\backend\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C5A1BEFF-5856-9BB9-DBC7-538845413967}|LMS.Core\\LMS.Core.csproj|c:\\users\\trainee.desktop-24l61ps\\documents\\udemylms\\backend\\lms.core\\entities\\section.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C5A1BEFF-5856-9BB9-DBC7-538845413967}|LMS.Core\\LMS.Core.csproj|solutionrelative:lms.core\\entities\\section.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24AB9D98-7955-2539-FDE6-370BAA8E207D}|LMS.API\\LMS.API.csproj|c:\\users\\trainee.desktop-24l61ps\\documents\\udemylms\\backend\\lms.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24AB9D98-7955-2539-FDE6-370BAA8E207D}|LMS.API\\LMS.API.csproj|solutionrelative:lms.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C5A1BEFF-5856-9BB9-DBC7-538845413967}|LMS.Core\\LMS.Core.csproj|c:\\users\\trainee.desktop-24l61ps\\documents\\udemylms\\backend\\lms.core\\entities\\lecture.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C5A1BEFF-5856-9BB9-DBC7-538845413967}|LMS.Core\\LMS.Core.csproj|solutionrelative:lms.core\\entities\\lecture.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24AB9D98-7955-2539-FDE6-370BAA8E207D}|LMS.API\\LMS.API.csproj|c:\\users\\trainee.desktop-24l61ps\\documents\\udemylms\\backend\\lms.api\\controllers\\coursecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24AB9D98-7955-2539-FDE6-370BAA8E207D}|LMS.API\\LMS.API.csproj|solutionrelative:lms.api\\controllers\\coursecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24AB9D98-7955-2539-FDE6-370BAA8E207D}|LMS.API\\LMS.API.csproj|c:\\users\\trainee.desktop-24l61ps\\documents\\udemylms\\backend\\lms.api\\controllers\\progresscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24AB9D98-7955-2539-FDE6-370BAA8E207D}|LMS.API\\LMS.API.csproj|solutionrelative:lms.api\\controllers\\progresscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C5A1BEFF-5856-9BB9-DBC7-538845413967}|LMS.Core\\LMS.Core.csproj|c:\\users\\trainee.desktop-24l61ps\\documents\\udemylms\\backend\\lms.core\\entities\\lectureresource.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C5A1BEFF-5856-9BB9-DBC7-538845413967}|LMS.Core\\LMS.Core.csproj|solutionrelative:lms.core\\entities\\lectureresource.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C5A1BEFF-5856-9BB9-DBC7-538845413967}|LMS.Core\\LMS.Core.csproj|c:\\users\\trainee.desktop-24l61ps\\documents\\udemylms\\backend\\lms.core\\entities\\resourcelink.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C5A1BEFF-5856-9BB9-DBC7-538845413967}|LMS.Core\\LMS.Core.csproj|solutionrelative:lms.core\\entities\\resourcelink.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{175E35EB-29AB-98F3-9B15-2F59F81AAD09}|LMS.Infrastructure\\LMS.Infrastructure.csproj|c:\\users\\trainee.desktop-24l61ps\\documents\\udemylms\\backend\\lms.infrastructure\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{175E35EB-29AB-98F3-9B15-2F59F81AAD09}|LMS.Infrastructure\\LMS.Infrastructure.csproj|solutionrelative:lms.infrastructure\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24AB9D98-7955-2539-FDE6-370BAA8E207D}|LMS.API\\LMS.API.csproj|c:\\users\\trainee.desktop-24l61ps\\documents\\udemylms\\backend\\lms.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24AB9D98-7955-2539-FDE6-370BAA8E207D}|LMS.API\\LMS.API.csproj|solutionrelative:lms.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24AB9D98-7955-2539-FDE6-370BAA8E207D}|LMS.API\\LMS.API.csproj|c:\\users\\trainee.desktop-24l61ps\\documents\\udemylms\\backend\\lms.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{24AB9D98-7955-2539-FDE6-370BAA8E207D}|LMS.API\\LMS.API.csproj|solutionrelative:lms.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\dotnet\\sdk\\9.0.301\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.NET.TargetFrameworkInference.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C5A1BEFF-5856-9BB9-DBC7-538845413967}|LMS.Core\\LMS.Core.csproj|c:\\users\\trainee.desktop-24l61ps\\documents\\udemylms\\backend\\lms.core\\lms.core.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{C5A1BEFF-5856-9BB9-DBC7-538845413967}|LMS.Core\\LMS.Core.csproj|solutionrelative:lms.core\\lms.core.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24AB9D98-7955-2539-FDE6-370BAA8E207D}|LMS.API\\LMS.API.csproj|c:\\users\\trainee.desktop-24l61ps\\documents\\udemylms\\backend\\lms.api\\lms.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{24AB9D98-7955-2539-FDE6-370BAA8E207D}|LMS.API\\LMS.API.csproj|solutionrelative:lms.api\\lms.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{175E35EB-29AB-98F3-9B15-2F59F81AAD09}|LMS.Infrastructure\\LMS.Infrastructure.csproj|c:\\users\\trainee.desktop-24l61ps\\documents\\udemylms\\backend\\lms.infrastructure\\lms.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{175E35EB-29AB-98F3-9B15-2F59F81AAD09}|LMS.Infrastructure\\LMS.Infrastructure.csproj|solutionrelative:lms.infrastructure\\lms.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\dotnet\\sdk\\9.0.301\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.PackageDependencyResolution.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24AB9D98-7955-2539-FDE6-370BAA8E207D}|LMS.API\\LMS.API.csproj|c:\\users\\trainee.desktop-24l61ps\\documents\\udemylms\\backend\\lms.api\\lms.api.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{24AB9D98-7955-2539-FDE6-370BAA8E207D}|LMS.API\\LMS.API.csproj|solutionrelative:lms.api\\lms.api.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Trainee.DESKTOP-24L61PS\\Documents\\UdemyLMS\\backend\\LMS.Infrastructure\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "LMS.Infrastructure\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\Trainee.DESKTOP-24L61PS\\Documents\\UdemyLMS\\backend\\LMS.Infrastructure\\AppDbContext.cs",
+              "RelativeToolTip": "LMS.Infrastructure\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-23T11:18:08.092Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ResourceLink.cs",
+              "DocumentMoniker": "C:\\Users\\Trainee.DESKTOP-24L61PS\\Documents\\UdemyLMS\\backend\\LMS.Core\\Entities\\ResourceLink.cs",
+              "RelativeDocumentMoniker": "LMS.Core\\Entities\\ResourceLink.cs",
+              "ToolTip": "C:\\Users\\Trainee.DESKTOP-24L61PS\\Documents\\UdemyLMS\\backend\\LMS.Core\\Entities\\ResourceLink.cs",
+              "RelativeToolTip": "LMS.Core\\Entities\\ResourceLink.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-23T11:17:57.331Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "LectureResource.cs",
+              "DocumentMoniker": "C:\\Users\\Trainee.DESKTOP-24L61PS\\Documents\\UdemyLMS\\backend\\LMS.Core\\Entities\\LectureResource.cs",
+              "RelativeDocumentMoniker": "LMS.Core\\Entities\\LectureResource.cs",
+              "ToolTip": "C:\\Users\\Trainee.DESKTOP-24L61PS\\Documents\\UdemyLMS\\backend\\LMS.Core\\Entities\\LectureResource.cs",
+              "RelativeToolTip": "LMS.Core\\Entities\\LectureResource.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-23T11:17:56.099Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ProgressController.cs",
+              "DocumentMoniker": "C:\\Users\\Trainee.DESKTOP-24L61PS\\Documents\\UdemyLMS\\backend\\LMS.API\\Controllers\\ProgressController.cs",
+              "RelativeDocumentMoniker": "LMS.API\\Controllers\\ProgressController.cs",
+              "ToolTip": "C:\\Users\\Trainee.DESKTOP-24L61PS\\Documents\\UdemyLMS\\backend\\LMS.API\\Controllers\\ProgressController.cs",
+              "RelativeToolTip": "LMS.API\\Controllers\\ProgressController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-23T11:16:08.202Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Section.cs",
+              "DocumentMoniker": "C:\\Users\\Trainee.DESKTOP-24L61PS\\Documents\\UdemyLMS\\backend\\LMS.Core\\Entities\\Section.cs",
+              "RelativeDocumentMoniker": "LMS.Core\\Entities\\Section.cs",
+              "ToolTip": "C:\\Users\\Trainee.DESKTOP-24L61PS\\Documents\\UdemyLMS\\backend\\LMS.Core\\Entities\\Section.cs",
+              "RelativeToolTip": "LMS.Core\\Entities\\Section.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-23T11:17:58.195Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CourseController.cs",
+              "DocumentMoniker": "C:\\Users\\Trainee.DESKTOP-24L61PS\\Documents\\UdemyLMS\\backend\\LMS.API\\Controllers\\CourseController.cs",
+              "RelativeDocumentMoniker": "LMS.API\\Controllers\\CourseController.cs",
+              "ToolTip": "C:\\Users\\Trainee.DESKTOP-24L61PS\\Documents\\UdemyLMS\\backend\\LMS.API\\Controllers\\CourseController.cs",
+              "RelativeToolTip": "LMS.API\\Controllers\\CourseController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-23T11:15:43.569Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Lecture.cs",
+              "DocumentMoniker": "C:\\Users\\Trainee.DESKTOP-24L61PS\\Documents\\UdemyLMS\\backend\\LMS.Core\\Entities\\Lecture.cs",
+              "RelativeDocumentMoniker": "LMS.Core\\Entities\\Lecture.cs",
+              "ToolTip": "C:\\Users\\Trainee.DESKTOP-24L61PS\\Documents\\UdemyLMS\\backend\\LMS.Core\\Entities\\Lecture.cs",
+              "RelativeToolTip": "LMS.Core\\Entities\\Lecture.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-23T12:00:03.306Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Trainee.DESKTOP-24L61PS\\Documents\\UdemyLMS\\backend\\LMS.API\\Program.cs",
+              "RelativeDocumentMoniker": "LMS.API\\Program.cs",
+              "ToolTip": "C:\\Users\\Trainee.DESKTOP-24L61PS\\Documents\\UdemyLMS\\backend\\LMS.API\\Program.cs",
+              "RelativeToolTip": "LMS.API\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-23T11:01:56.913Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\Trainee.DESKTOP-24L61PS\\Documents\\UdemyLMS\\backend\\LMS.API\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "LMS.API\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\Trainee.DESKTOP-24L61PS\\Documents\\UdemyLMS\\backend\\LMS.API\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "LMS.API\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAgwBsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-23T11:13:49.328Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\Trainee.DESKTOP-24L61PS\\Documents\\UdemyLMS\\backend\\LMS.API\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "LMS.API\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\Trainee.DESKTOP-24L61PS\\Documents\\UdemyLMS\\backend\\LMS.API\\Properties\\launchSettings.json",
+              "RelativeToolTip": "LMS.API\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-23T11:11:15.148Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "LMS.Core.csproj",
+              "DocumentMoniker": "C:\\Users\\Trainee.DESKTOP-24L61PS\\Documents\\UdemyLMS\\backend\\LMS.Core\\LMS.Core.csproj",
+              "RelativeDocumentMoniker": "LMS.Core\\LMS.Core.csproj",
+              "ToolTip": "C:\\Users\\Trainee.DESKTOP-24L61PS\\Documents\\UdemyLMS\\backend\\LMS.Core\\LMS.Core.csproj",
+              "RelativeToolTip": "LMS.Core\\LMS.Core.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAcwAUAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-23T11:01:56.847Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Microsoft.Common.CurrentVersion.targets",
+              "DocumentMoniker": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "ToolTip": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "ViewState": "AgIAAFwHAAAAAAAAAAAMwGEHAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2026-06-23T11:01:56.857Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Microsoft.NET.TargetFrameworkInference.targets",
+              "DocumentMoniker": "C:\\Program Files\\dotnet\\sdk\\9.0.301\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.NET.TargetFrameworkInference.targets",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\Program Files\\dotnet\\sdk\\9.0.301\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.NET.TargetFrameworkInference.targets",
+              "ToolTip": "C:\\Program Files\\dotnet\\sdk\\9.0.301\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.NET.TargetFrameworkInference.targets",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\Program Files\\dotnet\\sdk\\9.0.301\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.NET.TargetFrameworkInference.targets",
+              "ViewState": "AgIAAKUAAAAAAAAAAAAMwK8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2026-06-23T11:01:56.86Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "LMS.API.csproj",
+              "DocumentMoniker": "C:\\Users\\Trainee.DESKTOP-24L61PS\\Documents\\UdemyLMS\\backend\\LMS.API\\LMS.API.csproj",
+              "RelativeDocumentMoniker": "LMS.API\\LMS.API.csproj",
+              "ToolTip": "C:\\Users\\Trainee.DESKTOP-24L61PS\\Documents\\UdemyLMS\\backend\\LMS.API\\LMS.API.csproj",
+              "RelativeToolTip": "LMS.API\\LMS.API.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-23T11:01:56.903Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "LMS.Infrastructure.csproj",
+              "DocumentMoniker": "C:\\Users\\Trainee.DESKTOP-24L61PS\\Documents\\UdemyLMS\\backend\\LMS.Infrastructure\\LMS.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "LMS.Infrastructure\\LMS.Infrastructure.csproj",
+              "ToolTip": "C:\\Users\\Trainee.DESKTOP-24L61PS\\Documents\\UdemyLMS\\backend\\LMS.Infrastructure\\LMS.Infrastructure.csproj",
+              "RelativeToolTip": "LMS.Infrastructure\\LMS.Infrastructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-23T11:01:56.785Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Microsoft.PackageDependencyResolution.targets",
+              "DocumentMoniker": "C:\\Program Files\\dotnet\\sdk\\9.0.301\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.PackageDependencyResolution.targets",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\Program Files\\dotnet\\sdk\\9.0.301\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.PackageDependencyResolution.targets",
+              "ToolTip": "C:\\Program Files\\dotnet\\sdk\\9.0.301\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.PackageDependencyResolution.targets",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\Program Files\\dotnet\\sdk\\9.0.301\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.PackageDependencyResolution.targets",
+              "ViewState": "AgIAAHgAAAAAAAAAAAAAAA0BAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2026-06-23T11:01:56.908Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "LMS.API",
+              "DocumentMoniker": "C:\\Users\\Trainee.DESKTOP-24L61PS\\Documents\\UdemyLMS\\backend\\LMS.API\\LMS.API.csproj",
+              "RelativeDocumentMoniker": "LMS.API\\LMS.API.csproj",
+              "ToolTip": "C:\\Users\\Trainee.DESKTOP-24L61PS\\Documents\\UdemyLMS\\backend\\LMS.API\\LMS.API.csproj",
+              "RelativeToolTip": "LMS.API\\LMS.API.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-23T11:01:56.909Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
